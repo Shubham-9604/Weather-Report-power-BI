@@ -5,12 +5,12 @@ Designed an interactive weather monitoring dashboard in Power BI to visualize re
  * Added sunrise & sunset timings for day planning insights.
  * Visualized air quality breakdown (PM10, PM2.5, SO2, CO, O3, NO2) with AQI scoring.
  * Developed a chance-of-rain analysis to highlight weather risks for upcoming days.
- * Enabled multi-city comparison (Bangalore, Hyderabad, Lucknow) for broader analysis.
+ * Enabled multi-city comparison (Bangalore, Hyderabad, Lucknow, Pune, Mumbai, Noida) for broader analysis.
 Impact: Helped users track real-time climate conditions, anticipate weather risks, and understand air quality for data-driven environmental decisions.
 
 ✅ KPIs Shown in Your Dashboard
 
- 1) Current Temperature & Condition – 22.3°C, partly cloudy (with multi-city selection: Bangalore, Hyderabad, Lucknow).
+ 1) Current Temperature & Condition – 22.3°C, partly cloudy (with multi-city selection: Bangalore, Hyderabad, Lucknow, Pune, Mumbai, Noida).
  2) Forecasted Weather – Line chart of daily temperature trends for the week.
  3) Sunrise & Sunset Time – Daily timings.
  4) Humidity – Current humidity % (e.g., 88%).
